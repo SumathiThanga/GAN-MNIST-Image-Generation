@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv312/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Downloaded MNIST dataset
+data/
+
+# Generated images and training loss graphs
+outputs/
+
+# Trained model weights
+models/
+*.pth
+*.pt
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# Log files
+*.log
